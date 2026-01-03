@@ -1,0 +1,902 @@
+<!-- <!DOCTYPE html> -->
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Google Tag Manager -->
+  <script>(function (w, d, s, l, i) {
+      w[l] = w[l] || []; w[l].push({
+        'gtm.start':
+          new Date().getTime(), event: 'gtm.js'
+      }); var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-PGZH8HT');</script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Materialize - Compiled and minified CSS-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.95.3/css/materialize.min.css" />
+  <!-- Font Awesome Icon - CSS-->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css" />
+  <!-- Custom Styles-->
+  <link rel="stylesheet" href="./assets/css/style.css" />
+  <title>Michael Huang | Software Developer</title>
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-126939217-2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'UA-126939217-2');
+  </script>
+
+  <!-- Open Graph-->
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Michael Huang | Software Developer" />
+  <meta property="og:description" content="Software Developer" />
+  <meta property="og:url" content="https://varadbhogayata.github.io/" />
+  <meta property="og:site_name" content="Michael Huang | Software Developer" />
+  <meta property="article:publisher" content="https://varadbhogayata.github.io/" />
+  <meta property="og:image" content="https://varadbhogayata.github.io/examples/preview.JPG" />
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@varad_bhogayata" />
+  <meta name="twitter:title" content="Coder | Technofreak | Explorer | Minimalist | Humane" />
+  <meta name="twitter:description" content="Software Developer" />
+  <meta name="twitter:url" content="https://twitter.com/varad_bhogayata" />
+  <meta name="author" content="Michael Huang" />
+  <meta name="description"
+    content="Software Developer with a passion for backend development and artificial intelligence." />
+  <link rel="apple-touch-icon" sizes="57x57" href="./assets/img/favicon/apple-icon-57x57.png" />
+  <link rel="apple-touch-icon" sizes="60x60" href="./assets/img/favicon/apple-icon-60x60.png" />
+  <link rel="apple-touch-icon" sizes="72x72" href="./assets/img/favicon/apple-icon-72x72.png" />
+  <link rel="apple-touch-icon" sizes="76x76" href="./assets/img/favicon/apple-icon-76x76.png" />
+  <link rel="apple-touch-icon" sizes="114x114" href="./assets/img/favicon/apple-icon-114x114.png" />
+  <link rel="apple-touch-icon" sizes="120x120" href="./assets/img/favicon/apple-icon-120x120.png" />
+  <link rel="apple-touch-icon" sizes="144x144" href="./assets/img/favicon/apple-icon-144x144.png" />
+  <link rel="apple-touch-icon" sizes="152x152" href="./assets/img/favicon/apple-icon-152x152.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/img/favicon/apple-icon-180x180.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/img/favicon/android-icon-192x192.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/img/favicon/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="./assets/img/favicon/favicon-96x96.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="./assets/img/favicon/favicon-16x16.png" />
+  <link rel="manifest" href="./assets/img/favicon/manifest.json" />
+  <meta name="msapplication-TileColor" content="#ffffff" />
+  <meta name="msapplication-TileImage" content="./assets/img/favicon/ms-icon-144x144.png" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="robots" content="index, follow" />
+  <!-- Google Site Verification for indexing -->
+  <meta name="google-site-verification" content="_qxK8tePiU2fhnwlwnJ7pkDFnj1k2EiKq_cYGy1Cb84" />
+</head>
+
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PGZH8HT" height="0" width="0"
+      style="display:none;visibility:hidden"></iframe>
+  </noscript>
+
+  <!-- Navigation Menu-->
+  <!-- Nav class 1 -->
+  <nav class="hide-on-small-only">
+    <ul class="side-nav fixed section table-of-contents">
+
+      <li class="logo">
+        <a id="logo-container" aria-label="Navigate to the beginning of the page" href="#intro"
+          class="brand-logo grey-blue-text">
+          <img src="./assets/img/passport-new.png" class="circle img-responsive profile-pic" alt="avatar">
+        </a>
+      </li>
+
+
+      <li class="bold">
+        <a aria-label="Navigate to the Experience section" href="#experience"
+          class="waves-effect waves-dark teal-text"><i
+            class="mdi-action-trending-up small"></i><span>Experience</span></a>
+      </li>
+
+      <li class="bold">
+        <!-- mdi-av-web small
+             mdi-av-my-library-books small-->
+        <a aria-label="Navigate to the Projects section" href="#projects" class="waves-effect waves-dark teal-text"><i
+            class="mdi-av-my-library-books small"></i><span>Projects</span></a>
+      </li>
+
+      <li class="bold">
+        <!--
+        ICONS:
+        mdi-action-assessment
+        mdi-social-poll
+        mdi-av-equalizer
+        -->
+        <a aria-label="Navigate to the Skills section" href="#skills" class="waves-effect waves-dark teal-text"><i
+            class="mdi-action-assessment small"></i><span>Skills</span></a>
+      </li>
+
+      <li class="bold">
+        <!--
+        ICONS:
+        -->
+        <a aria-label="Navigate to the Education section" href="#education" class="waves-effect waves-dark teal-text"><i
+            class="mdi-social-school small"></i><span>Education</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the About section" href="#about" class="waves-effect waves-dark teal-text"><i
+            class="mdi-action-verified-user small"></i><span>Certifications</span></a>
+      </li>
+
+      <li class="bold">
+        <!-- 
+        1. mdi-communication-contacts
+        2. mdi-content-mail
+        3. mdi-communication-email
+        -->
+        <a aria-label="Navigate to the Contact section" href="#contact" class="waves-effect waves-dark teal-text"><i
+            class="mdi-content-mail small"></i><span>Contact</span></a>
+      </li>
+
+      <li class="bold">
+        <!--
+        ICONS:
+        1. mdi-action-description
+        2. mdi-file-folder
+        3. mdi-file-folder-open
+        4. mdi-file-attachment
+        5. mdi-file-folder-shared
+        -->
+        <!-- <a aria-label="Open Varad's resume in a new tab" href="#resume" target="_blank"
+          onclick="window.open('https://drive.google.com/file/d/1vYi-bMyIsZPve0x_clxY8xsDtiHiOMd3/view?usp=sharing')"
+          class="waves-effect waves-dark teal-text"><i class="mdi-file-folder-open small"></i><span>Resume</span></a> -->
+        <a aria-label="Open Varad's resume in a new tab"
+          href="https://drive.google.com/file/d/1eTOt0vUNH5CgpiQmpmLXwNv1uLzRZazx/view?usp=sharing" target="_blank"
+          class="waves-effect waves-dark teal-text"><i class="mdi-file-folder-open small"></i><span>Resume</span></a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Nav class 2 -->
+  <nav class="hide-on-large only trigger z-depth-1">
+    <a aria-label="Toggle visibility of the mobile navbar" href="#" data-activates="slide-out"
+      class="button-collapse"><i class="mdi-navigation-menu"></i></a>
+    <div class="name-title">
+      <a id="name" aria-label="Navigate to the beginning of the page" href="#" class="teal-text">Varad
+        Bhogayata</a><span class="black-text">Software Developer</span>
+    </div>
+  </nav>
+
+  <!-- Nav class 3 -->
+  <nav class="hide-on-large only">
+    <ul id="slide-out" class="side-nav">
+      <li class="bold">
+        <a aria-label="Navigate to the About section" href="#about" class="waves-effect waves-dark teal-text"><i
+            class="mdi-social-person small"></i><span>About</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the Experience section" href="#experience"
+          class="waves-effect waves-dark teal-text"><i
+            class="mdi-action-trending-up small"></i><span>Experience</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the Projects section" href="#projects" class="waves-effect waves-dark teal-text"><i
+            class="mdi-av-my-library-books small"></i><span>Projects</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the Skills section" href="#skills" class="waves-effect waves-dark teal-text"><i
+            class="mdi-action-assessment small"></i><span>Skills</span></a>
+      </li>
+
+      <li class="bold">
+        <a aria-label="Navigate to the Education section" href="#education" class="waves-effect waves-dark teal-text"><i
+            class="mdi-social-school small"></i><span>Education</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the Contact section" href="#contact" class="waves-effect waves-dark teal-text"><i
+            class="mdi-content-mail small"></i><span>Contact</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Open Varad's Resume in a new tab"
+          href="https://drive.google.com/file/d/1eTOt0vUNH5CgpiQmpmLXwNv1uLzRZazx/view?usp=sharing" target="_blank"
+          class="waves-effect waves-dark teal-text"><i class="mdi-file-folder-open small"></i><span>Resume</span></a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Main Content-->
+  <main>
+    <!-- First Section: Heading lines and image -->
+    <section id="intro" class="section scrollspy full-height">
+      <div class="overlay"></div>
+      <div class="container">
+        <div class="col-md-9">
+          <div class="content section-padding valign" style="margin-left: 10%; margin-top: 50px;">
+            <div class="caption">
+              <h2>Hi, I'm <span class="teal">Michael Huang.</span></h2>
+              <h5 style="color:#fff">A <span class="typing" style="font-weight: 300; color:#004d40"></span></h5>
+              <!-- <h5 style="color:#00796b">A <span class="typing" style="font-weight: 300; color:#fff"></span></h5> -->
+              <h5><b>Senior Full Stack Engineer</b> with 7+ years of professional experience, specializing in <b>Shopify
+                  API</b> development including GraphQL Admin API, Storefront API, custom app development, webhooks, and
+                headless commerce architectures. Proven track record of designing and delivering scalable,
+                high-performance e-commerce platforms and complex system integrations. Strong full-stack background with
+                hands-on experience in <b>React, Python,</b> and cloud-native development on AWS. Adept at building
+                secure, maintainable solutions, optimizing performance, and translating business requirements into
+                robust technical implementations for both startups and enterprise-level clients.
+              </h5>
+            </div>
+            <div class="social">
+              <a href="http://linkedin.com/in/michael-huang-b77b37a5" target="_blank">
+                <button class="icon-btn linkedin">
+                  <i class="fa fa-linkedin"></i>
+                </button>
+              </a>
+              <a href="https://github.com/michael1-alt" target="_blank">
+                <button class="icon-btn github">
+                  <i class="fa fa-github"></i>
+                </button>
+              </a>
+
+              <!-- <a href="https://angel.co/u/varad_bhogayata" target="_blank">
+                <button class="icon-btn angellist">
+                  <i class="fa fa-angellist"></i>
+                </button>
+              </a> -->
+
+              <!-- <a href="http://linkedin.com/in/michael-huang-b77b37a5" target="_blank">
+                  <span class="fa-stack fa-lg">
+                    <i class="fa fa-circle fa-stack-2x"></i>
+                    <i class="fa fa-linkedin fa-stack-1x fa-inverse"></i>
+
+                  </span>
+              </a> -->
+            </div>
+            <div class='buttons'>
+              <a href="#contact" class="contactme">Contact Me</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Second Section: About -->
+
+
+
+    <!-- Third Section: Experience -->
+    <section id="experience" class="section scrollspy">
+      <h3 class="page-title white-text teal">Experience</h3>
+      <div class="container">
+
+        <!-- Latest Experience -->
+        <div class="card">
+          <div class="card-content">
+            <div class="row">
+              <div class="col s12 m2">
+                <a href="https://www.lazertechnologies.com/" target="_blank">
+                  <svg width="100%" height="5%" viewBox="0 0 807 262" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M243.48 236V44.74H278.85V236H243.48Z" fill="black"></path>
+                    <path
+                      d="M361.863 239.406C324.397 239.406 294.529 207.704 294.529 168.404C294.529 129.104 324.397 96.878 361.863 96.878C385.443 96.878 397.757 106.572 405.093 121.244V99.76H440.201V236H405.879V213.73C398.543 229.188 386.229 239.406 361.863 239.406ZM329.899 168.142C329.899 188.84 345.095 207.442 367.627 207.442C390.945 207.442 405.879 189.626 405.879 168.404C405.879 147.182 390.945 128.842 367.627 128.842C345.095 128.842 329.899 146.92 329.899 168.142Z"
+                      fill="black"></path>
+                    <path
+                      d="M454.404 236V232.07L514.14 137.488C515.974 134.606 518.07 131.986 520.428 129.104H457.286V99.76H574.662V103.69L514.402 199.844C513.092 202.202 511.258 204.298 509.424 206.656H573.352V236H454.404Z"
+                      fill="black"></path>
+                    <path
+                      d="M644.406 239.406C602.224 239.406 573.927 207.442 573.927 168.142C573.927 128.842 603.534 96.354 644.406 96.354C685.278 96.354 713.573 128.842 713.573 168.142C713.573 172.072 713.312 176.264 712.526 180.718H610.607C614.537 196.7 626.59 207.966 644.406 207.966C659.602 207.966 671.392 200.106 677.68 189.626L705.19 210.324C694.186 227.354 671.392 239.406 644.406 239.406ZM610.607 154.256H677.942C674.012 139.06 661.173 126.746 643.881 126.746C627.113 126.746 614.537 138.012 610.607 154.256Z"
+                      fill="black"></path>
+                    <path
+                      d="M729.101 236V99.76H763.423V125.698C768.139 106.048 782.025 95.306 805.605 96.616V129.89H800.627C780.191 129.89 764.471 143.514 764.471 166.308V236H729.101Z"
+                      fill="black"></path>
+                    <path d="M193 236H0L61.4096 45H128.959L193 236Z" fill="black"></path>
+                  </svg></a>
+              </div>
+              <!-- <div class="col s12 m10"> -->
+              <div class="col s12 m10">
+                <p>
+                  <span class="card-title"><a href="https://www.lazertechnologies.com/" target="_blank"
+                      class="teal-text hoverline">Lazer Technologies</a></span>
+                </p>
+              </div>
+            </div>
+            <div class="role brown-text text-darken-2">Senior Full Stack Engineer, Shopify</div>
+            <ul>
+              <li>
+                Delivered headless commerce solutions with React and Next.js, improving storefront performance by 35–50% and enabling highly customized user experiences.
+              </li>
+              <li>
+                Integrated Shopify with ERP, CRM, payment gateways, and fulfillment platforms, reducing manual operations by 60%+ for merchants.
+              </li>
+              <li>Improved store and app performance through caching, API rate-limit handling, and optimized GraphQL queries, cutting API errors by 40%.</li>
+            </ul>
+          </div>
+          <div class="card-action">
+            <span>07/2023 11/2025 | Toronto, Remote Canada</span>
+          </div>
+        </div>
+
+
+        <div class="card">
+          <div class="card-content">
+            <div class="row">
+              <div class="col s12 m2">
+                <a href="https://www.klaviyo.com/" target="_blank">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 581 172" color="black"
+                    class="universalNavigation-module--logo--0f451" style="height: 2rem;">
+                    <path fill="black"
+                      d="M329.918 34.367a11.85 11.85 0 0 0 8.284-3.315 11.69 11.69 0 0 0 3.576-8.129 11.87 11.87 0 0 0-3.512-8.29 12.03 12.03 0 0 0-8.348-3.488 11.85 11.85 0 0 0-8.185 3.551 11.69 11.69 0 0 0-3.338 8.227 11.5 11.5 0 0 0 3.403 8.065 11.66 11.66 0 0 0 8.12 3.38M410.509 45.371h28.604v2.254a15.3 15.3 0 0 0-4.538 1.558c-2.615 1.215-7.845 7.104-11.86 16.973-6.799 17.148-13.943 37.404-21.442 60.618l-2.792 8.803c-1.223 3.979-2.269 6.576-2.792 8.143s-1.224 3.979-2.438 6.919a38.6 38.6 0 0 1-2.659 6.409c-1.401 2.597-4.016 7.923-6.107 9.525-3.316 2.773-8.2 5.889-14.298 5.37-11.86 0-20.751-8.803-20.928-19.217 0-7.105 4.538-11.779 11.337-11.779 4.884 0 9.236 2.641 9.236 8.134 0 3.988-4.006 8.143-4.006 10.221 0 5.369 3.138 7.922 9.245 7.922 4.875 0 8.864-3.116 11.851-9.349 4.016-7.104 4.361-14.894 1.046-23.557l-25.103-65.98c-5.761-15.237-10.122-20.246-15.521-20.783V45.3h39.578v2.253c-4.707.52-7.144 3.293-7.144 8.31 0 3.636 1.391 9.182 4.006 16.286l4.707 12.81c5.407 13.855 9.75 25.977 12.037 33.601 5.053-15.758 9.751-29.614 14.298-41.736 3.315-9.006 4.884-15.414 4.884-19.226 0-6.752-3.661-9.868-9.245-9.868zM135.158 129.714c-5.052-.88-9.413-5.37-9.413-14.895V0L96.972 6.233v2.43c4.884-.52 9.75 3.802 9.75 12.984v93.172c0 9.006-4.884 14.2-9.75 14.895q-.687.12-1.383.167a15.4 15.4 0 0 1-7.268-1.276c-3.865-1.673-7.091-4.657-9.821-9.111L65.203 98.366a24.44 24.44 0 0 0-11.884-9.785 24.64 24.64 0 0 0-15.418-.779L52.9 71.35c11.328-12.465 21.797-20.432 31.733-23.724V45.37H51.642v2.254c8.545 3.292 8.021 10.564-1.773 22.008l-21.096 24.41V0L0 6.233v2.43c4.884 0 9.75 4.841 9.75 13.327v92.829c0 10.221-4.706 14.2-9.75 14.895v2.254h38.222v-2.254c-6.276-.88-9.414-5.713-9.414-14.895v-17.14l8.19-9.005 19.838 32.378c4.707 7.799 9.068 10.916 16.044 10.916h66.391v-1.761s-1.897-.132-4.113-.493M214.368 118.763V80.029c-.382-25.326-11.072-36.858-35.554-36.858a34.97 34.97 0 0 0-21.619 7.27c-6.453 4.851-9.591 10.397-9.591 16.806 0 6.233 3.484 10.907 9.236 10.907 6.108 0 10.469-3.46 10.469-8.31 0-3.636-2.447-8.662-2.447-12.122 0-6.241 4.716-11.611 12.906-11.611 10.469 0 17.959 7.8 17.959 25.115v10.388l-8.714 2.077c-4.538.88-8.367 1.761-11.337 2.641s-6.798 2.078-11.337 3.803c-9.068 3.469-13.943 6.761-18.135 12.994a18.1 18.1 0 0 0-3.138 10.22c0 14.367 10.113 20.952 24.243 20.952 11.159 0 23.046-5.89 28.418-16.973.077 3.496.92 6.933 2.473 10.071 5.912 11.884 25.493 4.859 25.493 4.859v-2.253c-8.572 1.329-9.281-8.795-9.325-11.242m-18.615-11.99c0 5.713-2.092 10.388-6.275 13.68-4.007 3.293-8.191 5.027-12.552 5.027-8.545 0-14.129-5.546-14.129-15.767 0-4.841 2.659-9.349 4.884-11.945a21.3 21.3 0 0 1 6.107-4.332c2.961-1.558 4.432-2.359 6.453-3.292l7.978-2.94c4.006-1.558 6.444-2.421 7.49-2.94zM581 45.371h-67.818V0H581l-14.236 22.686zM443.147 120.946a45.33 45.33 0 0 1-12.933-32.263 44.5 44.5 0 0 1 3.224-17.337 44.8 44.8 0 0 1 9.709-14.76c8.554-9.014 19.031-13.53 31.263-13.53 12.046 0 22.533 4.516 31.086 13.53a44.2 44.2 0 0 1 9.845 14.722 44 44 0 0 1 3.256 17.375 44.6 44.6 0 0 1-3.276 17.443 44.9 44.9 0 0 1-9.825 14.82c-8.553 8.803-19.04 13.355-31.086 13.355-12.232 0-22.709-4.508-31.263-13.355m46.979-62.916c-3.448-6.699-7.978-10.625-13.296-11.682-10.787-2.156-20.325 8.856-23.879 26.366a82.6 82.6 0 0 0-1.091 23.847 65.8 65.8 0 0 0 6.577 22.889c3.457 6.708 7.978 10.625 13.296 11.681 10.788 2.157 20.6-9.322 24.181-27.008 2.97-14.78 1.463-32.782-5.832-46.102z">
+                    </path>
+                    <path fill="black"
+                      d="M340.032 114.819V45.371h-61.383v2.087c8.199 1.215 12.099 7.36 8.377 17.324-19.182 51.78-17.959 49.456-19.182 53.611-1.223-3.988-4.016-13.785-8.545-26.075-4.53-12.289-7.499-20.44-8.722-24.076-4.707-14.376-3.138-19.746 4.538-20.608V45.38h-39.764v2.254c5.93 1.215 11.16 7.966 15.521 20.088l6.107 15.758c6.71 17.025 14.591 40.494 17.223 48.497h13.216c4.255-12.325 21.327-61.508 23.614-66.508 2.464-5.696 5.256-10.01 8.377-12.994a15.54 15.54 0 0 1 5.378-3.722 15.64 15.64 0 0 1 6.446-1.19s9.582 0 9.582 9.182v58.074c0 9.684-4.707 14.2-9.591 14.895v2.254h38.018v-2.254c-5.026-.695-9.21-5.194-9.21-14.895">
+                    </path>
+                  </svg>
+                </a>
+              </div>
+              <!-- <div class="col s12 m10"> -->
+              <div class="col s12 m10">
+                <p>
+                  <span class="card-title"><a href="https://www.klaviyo.com/" target="_blank"
+                      class="teal-text hoverline">Klaviyo</a></span>
+                </p>
+              </div>
+            </div>
+            <div class="role brown-text text-darken-2">Senior Full Stack Engineer</div>
+            <ul>
+              <li>
+                Developed deep Shopify integrations using Shopify Admin GraphQL API, Storefront API, and webhooks, synchronizing millions of customers, orders, and product records into Klaviyo.
+              </li>
+              <li>
+                Engineered real-time ingestion pipelines processing 10M+ e-commerce events per day (orders, cart updates, product views) with high reliability and scalability.
+              </li>
+              <li>Built scalable, API-driven features for Klaviyo’s marketing automation platform, supporting 5,000+ e-commerce customers and real-time event processing.</li>
+            </ul>
+          </div>
+          <div class="card-action">
+            <span> 03/2020 05/2023 | Boston, MA</span>
+          </div>
+        </div>
+
+        <!-- Experience 2 -->
+        <div class="card">
+          <div class="card-content">
+            <div class="row">
+              <div class="col s12 m2">
+                <a href="https://www.attentive.com/" target="_blank">
+                <svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 186 32" fill="none" class="logo__attentive"><path d="M183.382 9.57232C183.382 8.87096 182.885 8.40338 182.067 8.40338L180.459 8.4326L180.489 11.9979H181.365V10.7705H181.891L182.651 11.9979H183.674L182.768 10.6244C182.956 10.5204 183.111 10.3678 183.219 10.1826C183.327 9.99748 183.383 9.78665 183.382 9.57232ZM181.891 10.0399H181.336V9.13397H181.979C182.095 9.12128 182.211 9.15368 182.304 9.22443C182.396 9.29517 182.458 9.39883 182.476 9.51388V9.54311C182.474 9.61534 182.456 9.68631 182.425 9.75143C182.394 9.81655 182.349 9.87437 182.294 9.92118C182.239 9.96799 182.175 10.0027 182.105 10.0232C182.036 10.0436 181.963 10.0493 181.891 10.0399ZM52.2556 26.0544C50.7651 26.0544 49.7423 24.8855 49.7423 23.1613V15.3001H55.8793V9.74767H49.7569L49.6985 3.37693H42.9186L42.9771 24.5933C42.9771 28.8891 45.841 31.8115 50.0492 31.8115C52.2702 31.8115 54.3743 31.49 56.04 30.7302V25.3238C54.8571 25.8728 53.5578 26.1236 52.2556 26.0544ZM68.4454 9.39699C62.1331 9.39699 57.282 14.3065 57.282 20.8234C57.282 27.2818 62.1331 31.7822 68.8253 31.7822C72.5952 31.7822 76.1312 30.438 78.2938 27.6617L73.092 25.2946C72.0399 26.259 70.4326 26.6389 69.0007 26.6389C66.6628 26.6389 64.3249 25.4407 64.0034 22.986H79.5212C79.7544 22.1088 79.8723 21.205 79.8718 20.2974C79.8718 13.6052 74.9915 9.39699 68.46 9.39699H68.4454ZM64.0034 18.6901C64.208 15.7677 66.3121 14.4234 68.6208 14.4234C71.2217 14.4234 73.1796 15.8846 73.1796 18.3978V18.6901H64.0034ZM36.4748 26.0544C34.9844 26.0544 33.9616 24.8855 33.9616 23.1613V15.3001H40.0985V9.74767H33.9762L33.9178 3.37693H27.1379L27.1963 24.5933C27.1963 28.8891 30.0602 31.8115 34.2684 31.8115C36.4894 31.8115 38.5935 31.49 40.2593 30.7302V25.3238C39.0772 25.8754 37.7772 26.1264 36.4748 26.0544ZM12.6576 9.39699C6.84211 9.39699 0.734375 13.2253 0.734375 20.9403C0.734375 27.3695 5.05947 31.8699 10.5243 31.8699C13.6512 31.8699 16.0183 30.6133 17.5672 28.3923L17.7717 31.49H24.3324V21.2033C24.3324 13.3714 18.5608 9.39699 12.6576 9.39699ZM12.6576 25.9375C9.70602 25.9375 7.57269 23.7458 7.57269 20.6481C7.57269 17.5504 9.67679 15.3586 12.6576 15.3586C15.4046 15.3586 17.6841 17.7549 17.6841 20.6481C17.6841 23.5412 15.4046 25.9375 12.6576 25.9375ZM181.745 6.79608C179.612 6.8253 178.238 8.19882 178.268 10.2445C178.297 12.2901 179.7 13.6344 181.833 13.6052C183.908 13.576 185.311 12.2025 185.281 10.1276C185.252 8.0527 183.849 6.76686 181.745 6.79608ZM181.833 13.0207C180.167 13.0499 179.027 11.9394 179.027 10.2445C179.027 8.5495 180.109 7.40978 181.774 7.38055C183.44 7.35133 184.551 8.46183 184.58 10.186C184.58 11.8518 183.469 12.9915 181.848 13.0207H181.833ZM148.606 9.77689L143.871 23.512L139.079 9.77689H131.714L140.54 31.4608H147.145L155.97 9.77689H148.606ZM166.169 9.39699C159.857 9.39699 155.006 14.3065 155.006 20.8234C155.006 27.2818 159.857 31.7822 166.549 31.7822C170.319 31.7822 173.855 30.438 176.017 27.6617L170.816 25.2946C169.764 26.259 168.156 26.6389 166.724 26.6389C164.386 26.6389 162.049 25.4407 161.727 22.986H177.245C177.478 22.1088 177.596 21.205 177.596 20.2974C177.596 13.6052 172.715 9.39699 166.169 9.39699ZM170.903 18.6901H161.727C161.932 15.7677 164.036 14.4234 166.344 14.4234C168.945 14.4234 170.903 15.8846 170.903 18.3978V18.6901ZM126.483 0.25C124.087 0.25 122.275 1.8573 122.275 4.10752C122.275 6.35773 124.087 8.02348 126.483 8.02348C128.88 8.02348 130.692 6.38696 130.692 4.10752C130.692 1.82808 128.909 0.25 126.483 0.25ZM95.711 9.36776C94.3408 9.34562 92.9882 9.67849 91.7848 10.334C90.5814 10.9895 89.5681 11.9452 88.8435 13.1084L88.6097 9.77689H82.0636V31.4608H88.8435V20.0928C88.9896 17.375 91.1814 15.3001 93.5777 15.3001C96.2663 15.3001 97.4937 17.3166 97.4937 19.859V31.4316H104.244V18.807C104.244 13.3129 100.898 9.36776 95.711 9.36776ZM116.401 26.0544C114.911 26.0544 113.888 24.8855 113.888 23.1613V15.3001H120.025V9.74767H113.888L113.83 3.37693H107.05L107.108 24.5933C107.108 28.8891 109.972 31.8115 114.18 31.8115C116.401 31.8115 118.505 31.49 120.171 30.7302V25.3238C118.994 25.8731 117.699 26.124 116.401 26.0544ZM123.064 9.77689V31.4608H129.903V9.77689C128.889 10.4487 127.7 10.807 126.483 10.807C125.267 10.807 124.078 10.4487 123.064 9.77689Z" fill="black"></path></svg>
+              </a>
+              </div>
+
+              <!-- <div class="col s12 m10"> -->
+              <div class="col s12 m10">
+                <p>
+                  <span class="card-title"><a href="https://www.attentive.com/" class="teal-text hoverline">Attentive</a></span>
+                </p>
+              </div>
+            </div>
+            <div class="role brown-text text-darken-2">Software Engineer</div>
+            <ul>
+              <li>
+                Implemented API-driven integrations, including Shopify APIs, to process customer profiles, messaging events, and commerce workflows across the platform.
+              </li>
+              <li>
+                Engineered backend services using Python and cloud-based infrastructure, reliably handling 5M+ events per day with high availability.
+              </li>
+              <li>
+                Enhanced system performance, monitoring, and reliability in a cloud-native production environment, cutting production incidents by 30%.
+              </li>
+            </ul>
+          </div>
+          <div class="card-action">
+            <span>06/2019 02/2020 | US(Remote)</span>
+          </div>
+        </div>
+
+        <!-- Experience 3 -->
+        <div class="card">
+          <div class="card-content">
+            <div class="row">
+              <div class="col s12 m2">
+                <a href="https://www.diffagency.com/" target="_blank"><img alt="Cignex logo"
+                    src="./assets/img/diff.svg" class="responsive-img center-block" /></a>
+              </div>
+              <div class="col s12 m10">
+                <p>
+                  <span class="card-title"><a href="https://www.diffagency.com/" target="_blank"
+                      class="teal-text hoverline">Diff Agency</a></span>
+                </p>
+              </div>
+            </div>
+            <div class="role brown-text text-darken-2">Software Developer Intern</div>
+            <ul>
+              <li>
+                Supported Shopify Admin API and Storefront API integrations under senior guidance, handling product, collection, and order data for live stores.
+              </li>
+              <li>
+                Assisted with third-party app integrations (payments, shipping, marketing tools), helping configure and test 5+ Shopify apps per project.
+              </li>
+              <li>
+                Debugged and fixed UI and functional issues across multiple Shopify stores, reducing reported frontend bugs by 30%.
+              </li>
+            </ul>
+          </div>
+          <div class="card-action">
+            <span>05/2018 06/2019 | Suite 810 Montreal</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Fourth Section: Projects -->
+    <section id="projects" class="section scrollspy">
+      <h3 class="page-title white-text teal">Projects</h3>
+      <div class="container">
+        <div class="row">
+
+          <div class="col s12 m6 l4">
+            <div class="card medium">
+              <div class="card-image waves-effect waves-block waves-light">
+                <a href="https://linx.software" target="_blank" rel="noopener">
+                  <img alt="Shopify API project" src="./assets/img/shopify_api.png" style="height: 100%; width: 100%" />
+                </a>
+              </div>
+              <div class="card-content">
+                <span class="card-title teal-text">Shopify API Aggregator</span>
+              </div>
+              <div class="card-action right-align">
+                <a aria-label="View source on GitHub" href="https://github.com/michael1-alt/shopify_api" target="_blank"
+                  class="btn-floating btn-small waves-effect waves-light blue-grey tooltipped" data-tooltip="View Source">
+                  <i class="fa fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col s12 m6 l4">
+            <div class="card medium">
+              <div class="card-image waves-effect waves-block waves-light">
+                <a href="https://choo-choo-on-base.up.railway.app/" target="_blank" rel="noopener">
+                  <img alt="Choo Choo On Base app" src="./assets/img/choo.png" style="height: 100%; width: 100%" />
+                </a>
+              </div>
+              <div class="card-content">
+                <span class="card-title teal-text">Choo Choo On Base</span>
+              </div>
+              <div class="card-action right-align">
+                <a aria-label="View source on GitHub" href="https://github.com/michael1-alt/choo_master" target="_blank"
+                  class="btn-floating btn-small waves-effect waves-light blue-grey tooltipped" data-tooltip="View Source">
+                  <i class="fa fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col s12 m6 l4">
+            <div class="card medium">
+              <div class="card-image waves-effect waves-block waves-light">
+                <a href="https://vercel.com/docs/errors/DEPLOYMENT_NOT_FOUND" target="_blank" rel="noopener">
+                  <img alt="Vercel deployment troubleshooting" src="./assets/img/vercel.png" style="height: 100%; width: 100%" />
+                </a>
+              </div>
+              <div class="card-content">
+                <span class="card-title teal-text">Vercel Deployment Debug</span>
+              </div>
+              <div class="card-action right-align">
+                <a aria-label="View source on GitHub" href="https://github.com/michael1-alt/shopify_app" target="_blank"
+                  class="btn-floating btn-small waves-effect waves-light blue-grey tooltipped" data-tooltip="View Source">
+                  <i class="fa fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col s12 m6 l4">
+            <div class="card medium">
+              <div class="card-image waves-effect waves-block waves-light">
+                <a href="https://gazzar-demo.netlify.app/" target="_blank" rel="noopener">
+                  <img alt="Gazzar demo storefront" src="./assets/img/gazzar.png" style="height: 100%; width: 100%" />
+                </a>
+              </div>
+              <div class="card-content">
+                <span class="card-title teal-text">Gazzar Demo</span>
+              </div>
+              <div class="card-action right-align">
+                <a aria-label="View source on GitHub" href="https://github.com/michael1-alt/gazzar" target="_blank"
+                  class="btn-floating btn-small waves-effect waves-light blue-grey tooltipped" data-tooltip="View Source">
+                  <i class="fa fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col s12 m6 l4">
+            <div class="card medium">
+              <div class="card-image waves-effect waves-block waves-light">
+                <a href="https://shopify-non-embedded-app-template.vercel.app/" target="_blank" rel="noopener">
+                  <img alt="Shopify non-embedded app template" src="./assets/img/shopify_non.png" style="height: 100%; width: 100%" />
+                </a>
+              </div>
+              <div class="card-content">
+                <span class="card-title teal-text">Shopify Non-Embedded Template</span>
+              </div>
+              <div class="card-action right-align">
+                <a aria-label="View source on GitHub" href="https://github.com/michael1-alt/shopify_non" target="_blank"
+                  class="btn-floating btn-small waves-effect waves-light blue-grey tooltipped" data-tooltip="View Source">
+                  <i class="fa fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col s12 m6 l4">
+            <div class="card medium">
+              <div class="card-image waves-effect waves-block waves-light">
+                <a href="https://shopifyvue.uagency.org/" target="_blank" rel="noopener">
+                  <img alt="Shopify Vue starter" src="./assets/img/shopify_vue.png" style="height: 100%; width: 100%" />
+                </a>
+              </div>
+              <div class="card-content">
+                <span class="card-title teal-text">Shopify Vue Starter</span>
+              </div>
+              <div class="card-action right-align">
+                <a aria-label="View source on GitHub" href="https://github.com/michael1-alt/shopify_vue" target="_blank"
+                  class="btn-floating btn-small waves-effect waves-light blue-grey tooltipped" data-tooltip="View Source">
+                  <i class="fa fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col s12 m6 l4">
+            <div class="card medium">
+              <div class="card-image waves-effect waves-block waves-light">
+                <a href="https://woosignal.com/" target="_blank" rel="noopener">
+                  <img alt="WooSignal platform" src="./assets/img/woosignal.png" style="height: 100%; width: 100%" />
+                </a>
+              </div>
+              <div class="card-content">
+                <span class="card-title teal-text">WooSignal</span>
+              </div>
+              <div class="card-action right-align">
+                <a aria-label="View source on GitHub" href="https://github.com/michael1-alt/store_duplicator" target="_blank"
+                  class="btn-floating btn-small waves-effect waves-light blue-grey tooltipped" data-tooltip="View Source">
+                  <i class="fa fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col s12 m6 l4">
+            <div class="card medium">
+              <div class="card-image waves-effect waves-block waves-light">
+                <a href="https://shopify-order-wizard.gilgreenberg.com/" target="_blank" rel="noopener">
+                  <img alt="Shopify order wizard" src="./assets/img/shopify_order.png" style="height: 100%; width: 100%" />
+                </a>
+              </div>
+              <div class="card-content">
+                <span class="card-title teal-text">Shopify Order Wizard</span>
+              </div>
+              <div class="card-action right-align">
+                <a aria-label="View source on GitHub" href="https://github.com/michael1-alt/shopify_order" target="_blank"
+                  class="btn-floating btn-small waves-effect waves-light blue-grey tooltipped" data-tooltip="View Source">
+                  <i class="fa fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col s12 m6 l4">
+            <div class="card medium">
+              <div class="card-image waves-effect waves-block waves-light">
+                <a href="https://weaverse.io/" target="_blank" rel="noopener">
+                  <img alt="Weaverse platform" src="./assets/img/weaverse.png" style="height: 100%; width: 100%" />
+                </a>
+              </div>
+              <div class="card-content">
+                <span class="card-title teal-text">Weaverse</span>
+              </div>
+              <div class="card-action right-align">
+                <a aria-label="View source on GitHub" href="https://github.com/michael1-alt/shopify_partners" target="_blank"
+                  class="btn-floating btn-small waves-effect waves-light blue-grey tooltipped" data-tooltip="View Source">
+                  <i class="fa fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fifth Section: Skills -->
+    <section id="skills" class="section scrollspy">
+      <h3 class="page-title white-text teal">Skills</h3>
+      <div class="container">
+        <div class="card">
+          <div class="card-content">
+            <h4 class="brown-text light"><i class="fa fa-shopping-cart"></i>&nbsp; Shopify Ecosystem</h4>
+            <div class="skill-list">
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Shopify Liquid</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Shopify Hydrogen</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Shopify Functions</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Shopify Polaris</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Shopify CLI</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Shopify Admin API</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Shopify Storefront API</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Shopify App Bridge</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Shopify Theme Kit</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Klaviyo</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Ngrok</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>SEO Optimization</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>CRO Testing</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h4 class="brown-text light"><i class="fa fa-code"></i>&nbsp; Frontend Technologies</h4>
+            <div class="skill-list">
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>HTML</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>CSS</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Sass</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Tailwind CSS</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Material UI</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>AntD</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>JavaScript</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>TypeScript</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>React</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Redux</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Next.js</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Gatsby</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Vue</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Angular</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Alpine.js</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>GSAP</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h4 class="brown-text light"><i class="fa fa-server"></i>&nbsp; Backend Technologies</h4>
+            <div class="skill-list">
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Node.js</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Express.js</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Nest.js</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>PHP</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>WordPress</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>C#</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>ASP.NET Core</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>GraphQL</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>RESTful API</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>OAuth 2.0</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>JWT</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h4 class="brown-text light"><i class="fa fa-cloud"></i>&nbsp; Databases & Cloud</h4>
+            <div class="skill-list">
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>PostgreSQL</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>MongoDB</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Firebase</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>MySQL</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Redis</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>AWS S3</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Lambda</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>EC2</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>CloudFront</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Azure</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>GCP</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>CI/CD</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h4 class="brown-text light"><i class="fa fa-line-chart"></i>&nbsp; Analytics & Payments</h4>
+            <div class="skill-list">
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Google Analytics GA4</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Google Tag Manager</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Stripe</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>PayPal</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Apple Pay</span>
+              <span class="skill-chip"><i class="fa fa-check-circle"></i>Algolia</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- certifications -->
+        <!-- <div class="card">
+          <div class="card-content">
+            <h4 class="brown-text light">Certificates</h4>
+            <div class="row text-left">
+              <div class="container">
+                <div class="row">
+                  <div class="col s12 m6 l6">
+                    <div class="card">
+                      <div class="card-image">
+                        <img src="./assets/img/mooc-machine-learning-coursera-800x500.jpg">
+                      </div>
+                      <div class="card-content">
+                        <span class="card-title teal-text">Machine Learning (Stanford)</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col s12 m6 l6">
+                    <div class="card">
+                      <div class="card-image">
+                        <img src="./assets/img/mooc-algorithms-stanford-2-800x500.jpg">
+                      </div>
+                      <div class="card-content">
+                        <span class="card-title teal-text">Algorithms (Stanford)</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div> -->
+
+      </div>
+    </section>
+
+    <!-- Seventh Section: Education -->
+    <section id="education" class="section scrollspy">
+      <h3 class="page-title white-text teal">Education</h3>
+      <div class="container">
+        <div class="row">
+          <!-- Education -->
+          <div class="col s12 m12 l12">
+            <div class="card">
+              <div class="card-content education-card">
+                <div class="education-details">
+                  <p>
+                    <span class="card-title"><a href="ttps://www.umb.edu" target="_blank"
+                        class="teal-text hoverline">University of California</a></span>
+                  </p>
+                  <p class="brown-text">Oakland, CA, US</p>
+                  <p class="brown-text">09/2016 - 09/2018</p>
+                  <p>
+                    <b>Degree: </b>Master of Computer Science
+                    <br>
+                    <b>CGPA: </b>3.9/4.0
+                  </p>
+                </div>
+                <img src="./assets/img/Seal_of_the_University_of_California.svg-removebg-preview.png" alt="Boston University School of Business logo" 
+                  class="education-logo" style="margin-right:10%">
+              </div>
+            </div>
+          </div>
+          <div class="col s12 m12 l12">
+            <div class="card">
+              <div class="card-content education-card">
+                <div class="education-details">
+                  <p>
+                    <span class="card-title"><a href="ttps://www.umb.edu" target="_blank"
+                        class="teal-text hoverline">University of Massachusetts at Boston</a></span>
+                  </p>
+                  <p class="brown-text">Boston, US</p>
+                  <p class="brown-text">09/2012 - 03/2016</p>
+                  <p>
+                    <b>Degree: </b>Master of Computer Science
+                    <br>
+                    <b>CGPA: </b>3.8/4.0
+                  </p>
+                </div>
+                <img src="./assets/img/university.svg" alt="Boston University School of Business logo"
+                  class="education-logo" style="margin-right:10%">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section scrollspy">
+      <h3 class="page-title white-text teal">Certifications</h3>
+      <div class="container flow-text">
+        <p>
+        <ul>
+          <li><b>Shopify Partner Academy – Shopify Foundations</b></li>
+          <li><b>Shopify Theme Development Certification</b></li>
+          <li><b>AWS Certified Developer – Associate</b></li>
+          <li><b>Meta React Developer Certificate</b></li>
+        </ul>
+
+        </p>
+
+        <!-- <p>
+          
+          Detail-oriented Software Developer with professional experience in Backend Development, Machine Learning, Computer Vision. I am adept in Python, Django, Flask, SQL, Machine Learning, Computer Vision.           
+        </p> -->
+        <p>
+          Looking for an opportunity to work in a challenging position combining my skills in Software Engineering,
+          which provides professional development, interesting experiences and personal growth.
+        </p>
+        <!-- <p>
+          Another Paragraph
+        </p>  -->
+        <!-- <p>
+        <strong>Current Focus</strong>:&nbsp;<a aria-label="Navigate to the Inclusive Design Patterns homepage"
+          href="https://www.smashingmagazine.com/inclusive-design-patterns/">Accessibility</a>&nbsp;//&nbsp;<a
+          aria-label="Navigate to the Full Stack React homepage"
+          href="https://www.fullstackreact.com/">React</a>&nbsp;//&nbsp;<a
+          aria-label='Navigate to the article "Scalable CSS"'
+          href="https://mrmrs.github.io/writing/2016/03/24/scalable-css/">Design Systems</a>
+        </p> -->
+      </div>
+    </section>
+
+    <!-- Eight Section: Contact -->
+    <section id="contact" class="section scrollspy full-height">
+      <h3 class="page-title white-text teal">Contact</h3>
+      <div class="container">
+        <p>
+          <a aria-label="Call Varad" data-position="top" data-tooltip="Call Varad"
+            class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped"><i class="fa fa-phone"></i><a
+              aria-label="Call Varad">+19707840508</a></a>
+        </p>
+        <p>
+          <a aria-label="Email Varad" href="mailto:michaelhuang51@outlook.com" target="_blank" data-position="top"
+            data-tooltip="Email Varad" class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped"><i
+              class="fa fa-envelope"></i><a aria-label="Email Varad" href="mailto:michaelhuang51@outlook.com"
+              class="hoverline">michaelhuang51@outlook.com</a></a>
+        </p>
+        <p>
+          <a aria-label="View Varad on GitHub" href="http://github.com/varadbhogayata" target="_blank"
+            data-position="top" data-tooltip="View Varad on GitHub"
+            class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped"><i class="fa fa-github"></i><a
+              aria-label="Varad on Github" href="http://github.com/varadbhogayata" class="hoverline"
+              target="_blank">github.com/michael1-alt</a></a>
+        </p>
+        <p>
+          <a aria-label="View Varad on LinkedIn" href="http://linkedin.com/in/michael-huang-b77b37a5" target="_blank"
+            data-position="top" data-tooltip="View Varad on LinkedIn"
+            class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped"><i
+              class="fa fa-linkedin"></i><a aria-label="Varad on LinkedIn" href="http://linkedin.com/in/michael-huang-b77b37a5"
+              class="hoverline" target="_blank">linkedin.com/in/michael-huang-b77b37a5</a></a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- typed.js -->
+  <script src="assets/vendor/typed.js/typed.min.js"></script>
+  <script type="text/javascript">
+    var typed = new Typed('.typing', {
+      strings: ["Senior Software Engineer", "Shopify Developer", "Full Stack Developer"],
+      loop: true,
+      typeSpeed: 80,
+      backSpeed: 40
+    });
+  </script>
+
+
+  <!-- jQuery-->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+
+  <!-- Materialize - Compiled and minified JavaScript-->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.95.3/js/materialize.min.js"></script>
+  <script>
+    // Materialize - Initializers
+    $(document).ready(function () {
+      $(".scrollspy").scrollSpy()
+      // Initialize collapse button
+      $(".button-collapse").sideNav({
+        menuWidth: 190, // Default is 240
+        edge: "left", // Choose the horizontal origin
+        closeOnClick: true // Closes side-nav on <a> clicks, useful for Angular/Meteor
+      })
+    })
+  </script>
+</body>
+
+</html>
